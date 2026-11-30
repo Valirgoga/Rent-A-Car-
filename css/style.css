@@ -1,0 +1,294 @@
+:root {
+  --line: #e5eaf1;
+  --shadow: 0 5px 20px rgba(20, 36, 58, 0.08);
+  --navy: #14243a;
+  --muted: #697586;
+  --blue: #2563eb;
+}
+
+* {
+  font-family: Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #172337;
+  line-height: 1.6;
+  font-family: Arial, sans-serif;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.site-header {
+  height: 76px;
+  background: #fff;
+  border-bottom: 1px solid #e5eaf1;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font:
+    700 25px Arial,
+    sans-serif;
+  letter-spacing: -1px;
+  color: #14243a;
+}
+.logo span {
+  color: #2563eb;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #526071;
+  transition: 0.2s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2563eb;
+}
+.nav-links .nav-register {
+  background: #2563eb;
+  color: #fff;
+  padding: 10px 17px;
+  border-radius: 9px;
+}
+.nav-links .nav-register:hover {
+  background: #1d4ed8;
+  color: #fff;
+}
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 25px;
+  color: #14243a;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding-block: 68px 75px;
+  min-height: 530px;
+}
+
+.hero-copy {
+  flex: 1;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #2563eb;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: #14243a;
+  margin: 0 0 18px;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.muted {
+  color: #697586;
+}
+
+.hero-copy > .muted {
+  max-width: 480px;
+  font-size: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 19px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-light {
+  background: #eef3ff;
+  color: #2563eb;
+}
+
+.hero-points {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 27px;
+  color: #596779;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.slider {
+  position: relative;
+  flex: 1.1;
+  min-width: 0;
+  height: 365px;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(20, 36, 58, 0.08);
+  background: #e9edf3;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.45s;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide:after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
+}
+
+.slide-caption {
+  position: absolute;
+  z-index: 2;
+  bottom: 28px;
+  left: 28px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide-caption strong {
+  font-size: 22px;
+}
+
+.slide-caption span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.slider-arrow {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #e5eaf1;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #14243a;
+  font-size: 21px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slider-arrow.prev {
+  left: 12px;
+}
+
+.slider-arrow.next {
+  right: 12px;
+}
+
+.slider-dots {
+  position: absolute;
+  z-index: 4;
+  right: 25px;
+  bottom: 18px;
+  display: flex;
+  gap: 6px;
+}
+
+.slider-dots button {
+  width: 7px;
+  height: 7px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff80;
+  padding: 0;
+  cursor: pointer;
+}
+
+.slider-dots button.active {
+  background: #fff;
+  width: 20px;
+  border-radius: 6px;
+}
