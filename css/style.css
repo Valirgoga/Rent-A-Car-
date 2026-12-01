@@ -1,3 +1,4 @@
+/* Ngjyrat kryesore */
 :root {
   --line: #e5eaf1;
   --shadow: 0 5px 20px rgba(20, 36, 58, 0.08);
@@ -6,15 +7,16 @@
   --blue: #2563eb;
 }
 
+/* Rregullat baze */
 * {
   font-family: Arial, sans-serif;
-}
-* {
   box-sizing: border-box;
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   margin: 0;
   background: #ffffff;
@@ -22,25 +24,31 @@ body {
   line-height: 1.6;
   font-family: Arial, sans-serif;
 }
+
 img {
   display: block;
   max-width: 100%;
 }
+
 a {
   color: inherit;
   text-decoration: none;
 }
+
 button,
 input,
 select,
 textarea {
   font: inherit;
 }
+
 .container {
   width: 90%;
   max-width: 1120px;
   margin: 0 auto;
 }
+
+/* Navbar */
 .site-header {
   height: 76px;
   background: #fff;
@@ -51,11 +59,13 @@ textarea {
   top: 0;
   z-index: 20;
 }
+
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
+
 .logo {
   font:
     700 25px Arial,
@@ -63,34 +73,41 @@ textarea {
   letter-spacing: -1px;
   color: #14243a;
 }
+
 .logo span {
   color: #2563eb;
 }
+
 .nav-links {
   display: flex;
   align-items: center;
   gap: 30px;
 }
+
 .nav-links a {
   font-size: 14px;
   font-weight: 600;
   color: #526071;
   transition: 0.2s;
 }
+
 .nav-links a:hover,
 .nav-links a.active {
   color: #2563eb;
 }
+
 .nav-links .nav-register {
   background: #2563eb;
   color: #fff;
   padding: 10px 17px;
   border-radius: 9px;
 }
+
 .nav-links .nav-register:hover {
   background: #1d4ed8;
   color: #fff;
 }
+
 .menu-toggle {
   display: none;
   border: 0;
@@ -100,6 +117,7 @@ textarea {
   cursor: pointer;
 }
 
+/* Ballina */
 .hero {
   display: flex;
   align-items: center;
@@ -148,6 +166,7 @@ textarea {
   flex-wrap: wrap;
 }
 
+/* Butonat */
 .btn {
   display: inline-flex;
   justify-content: center;
@@ -176,6 +195,21 @@ textarea {
   color: #2563eb;
 }
 
+.btn-outline {
+  background: #fff;
+  color: #2563eb;
+  border: 1px solid #cddcff;
+}
+
+.btn-outline:hover {
+  background: #f3f6ff;
+}
+
+.full {
+  width: 100%;
+}
+
+/* Pikat e Ballines */
 .hero-points {
   display: flex;
   gap: 18px;
@@ -186,6 +220,7 @@ textarea {
   font-weight: 600;
 }
 
+/* Slider */
 .slider {
   position: relative;
   flex: 1.1;
@@ -291,4 +326,684 @@ textarea {
   background: #fff;
   width: 20px;
   border-radius: 6px;
+}
+
+/* Formulari i rezervimit ne Balline */
+.booking-section {
+  background: #f6f8fb;
+  padding: 55px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  font:
+    700 29px Arial,
+    sans-serif;
+  color: #14243a;
+  margin: 0 0 8px;
+}
+
+.section-heading p {
+  margin-top: 5px;
+}
+
+.booking-form {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(20, 36, 58, 0.08);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #344256;
+  flex: 1;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  background: #fff;
+  color: #172337;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb18;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.booking-form .btn {
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+/* Seksioni i makinave ne Balline dhe faqja Makinat */
+.section {
+  padding-block: 70px;
+}
+
+.car-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.car-card {
+  flex: 1 1 calc(33.333% - 22px);
+  min-width: 260px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 5px 20px rgba(20, 36, 58, 0.04);
+}
+
+.car-card > img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  border-radius: 11px;
+}
+
+.car-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px 3px;
+}
+
+.car-info h2,
+.car-info h3 {
+  font:
+    700 16px Arial,
+    sans-serif;
+  margin: 0 0 4px;
+  color: #14243a;
+}
+
+.car-info p {
+  font-size: 12px;
+  margin: 0;
+}
+
+.car-info strong {
+  color: #2563eb;
+  white-space: nowrap;
+  font-size: 16px;
+}
+
+.car-info small {
+  font-size: 10px;
+  color: #697586;
+  font-weight: 500;
+}
+
+.book-car {
+  margin-top: 8px;
+}
+
+/* Faqja e makinave */
+.page-main {
+  padding-block: 55px 80px;
+  min-height: 70vh;
+}
+
+.page-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.page-intro h1 {
+  font-size: 40px;
+  line-height: 1.12;
+  letter-spacing: -1px;
+  color: #14243a;
+  margin: 0 0 18px;
+}
+
+.page-intro .muted {
+  margin: 0;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 350px;
+  margin: 0 0 22px;
+}
+
+.filter-row label {
+  flex: 0 0 auto;
+}
+
+.filter-row select {
+  max-width: 190px;
+}
+
+/* Mesazhet e formularit */
+.form-message {
+  font-size: 13px;
+  font-weight: 600;
+  color: #16834a;
+  min-height: 18px;
+  margin: 10px 0 0;
+}
+
+.form-message.error {
+  color: #c0392b;
+}
+
+/* Seksionet shtese te Ballines */
+.why-section {
+  background: #fff;
+  padding: 68px 0 74px;
+}
+
+.benefit-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.benefit-card {
+  flex: 1;
+  background: #f6f8fb;
+  border: 1px solid #e5eaf1;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.benefit-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e8efff;
+  color: #2563eb;
+  font:
+    700 14px Arial,
+    sans-serif;
+}
+
+.benefit-card h3 {
+  font:
+    700 17px Arial,
+    sans-serif;
+  color: #14243a;
+  margin: 17px 0 7px;
+}
+
+.benefit-card p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.home-cta {
+  background: #2563eb;
+  color: #fff;
+  padding: 42px 0;
+}
+
+.home-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.home-cta .eyebrow {
+  color: #dbe7ff;
+}
+
+.home-cta h2 {
+  font:
+    700 27px Arial,
+    sans-serif;
+  margin: 0 0 6px;
+}
+
+.home-cta p:not(.eyebrow) {
+  margin: 0;
+  color: #e0eaff;
+  font-size: 14px;
+}
+
+.home-cta .btn-light {
+  background: #fff;
+  color: #2563eb;
+  white-space: nowrap;
+}
+
+/* Footer */
+.footer {
+  background: #101e31;
+  color: #d5deea;
+  padding: 48px 0 0;
+  margin-top: 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.footer-grid {
+  display: flex;
+  gap: 45px;
+  justify-content: space-between;
+  padding-bottom: 35px;
+}
+
+.footer-brand {
+  flex: 1.5;
+  max-width: 330px;
+}
+
+.footer-brand .logo {
+  color: #fff;
+  font-size: 27px;
+}
+
+.footer-brand p {
+  color: #b9c5d4;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 14px 0;
+}
+
+.footer-social {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.footer-social span {
+  font-size: 11px;
+  color: #dce6f3;
+  border: 1px solid #435167;
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 120px;
+}
+
+.footer-column h3 {
+  font:
+    700 14px Arial,
+    sans-serif;
+  color: #fff;
+  margin: 5px 0 8px;
+}
+
+.footer-column a,
+.footer-column p {
+  font-size: 12px;
+  color: #b9c5d4;
+  margin: 0;
+  transition: 0.2s;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+.footer-hours {
+  font-size: 11px;
+  color: #8fa0b5;
+  margin-top: 4px;
+}
+
+.footer-contact p {
+  margin-bottom: 5px;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .hero {
+    gap: 28px;
+    padding-block: 48px;
+  }
+
+  .slider {
+    height: 320px;
+  }
+
+  .hero-points {
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 17px;
+  }
+
+  .car-card {
+    flex-basis: calc(50% - 22px);
+  }
+
+  .footer-grid {
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  .footer-brand {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .footer-column {
+    flex: 1 1 140px;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    height: 68px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid #e5eaf1;
+    padding: 18px 22px 22px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links .nav-register {
+    text-align: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: 42px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .slider {
+    flex: auto;
+    width: 100%;
+    height: 260px;
+  }
+
+  .booking-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .booking-form label {
+    width: 100%;
+  }
+
+  .section {
+    padding-block: 50px;
+  }
+
+  .car-card {
+    flex-basis: 100%;
+  }
+
+  .car-card > img {
+    height: 210px;
+  }
+
+  .page-main {
+    padding-block: 40px 55px;
+  }
+
+  .page-intro h1 {
+    font-size: 32px;
+  }
+
+  .filter-row {
+    flex-wrap: wrap;
+  }
+
+  .filter-row label {
+    width: 100%;
+  }
+
+  .filter-row select {
+    max-width: none;
+  }
+
+  .benefit-grid {
+    flex-direction: column;
+  }
+
+  .home-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .home-cta h2 {
+    font-size: 23px;
+  }
+
+  .footer-grid {
+    gap: 28px;
+  }
+
+  .footer-brand {
+    flex-basis: 100%;
+  }
+
+  .footer-column {
+    flex-basis: calc(50% - 15px);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 7px;
+  }
+}
+
+/* Faqja e rezervimit te makines */
+
+.booking-page-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 25px;
+  align-items: start;
+  margin-top: 35px;
+}
+
+.booking-vehicle-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.vehicle-details {
+  margin-bottom: 20px;
+}
+
+.vehicle-details img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.vehicle-details h2 {
+  font-size: 23px;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+
+.vehicle-details p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.vehicle-details strong {
+  color: var(--blue);
+}
+
+.form-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+}
+
+.booking-details-card h2 {
+  font-size: 23px;
+  color: var(--navy);
+  margin: 0 0 5px;
+}
+
+.booking-details-card > p {
+  font-size: 13px;
+  margin: 0 0 22px;
+}
+
+.booking-details-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.booking-details-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #344256;
+}
+
+.booking-details-card input,
+.booking-details-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  background: #fff;
+  color: #172337;
+}
+
+.booking-details-card input:focus,
+.booking-details-card select:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #2563eb18;
+}
+
+.booking-date-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.booking-total-box {
+  background: #f1f5ff;
+  border: 1px solid #dce7ff;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.booking-total-box span {
+  font-size: 13px;
+  color: #596779;
+  font-weight: 600;
+}
+
+.booking-total-box p {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 5px 0 0;
+}
+
+.booking-details-card button {
+  min-height: 46px;
+}
+
+@media (max-width: 850px) {
+  .booking-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-details img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 650px) {
+  .booking-page-layout {
+    gap: 18px;
+    margin-top: 25px;
+  }
+
+  .booking-vehicle-card,
+  .form-card {
+    padding: 17px;
+  }
+
+  .booking-date-row {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-details img {
+    height: 210px;
+  }
+
+  .booking-details-card h2 {
+    font-size: 20px;
+  }
 }
