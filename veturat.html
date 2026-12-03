@@ -40,17 +40,48 @@
         </select>
       </div>
       <section class="car-grid" id="all-cars">
+        <article class="car-card" data-category="hatchback">
+          <img src="assets/images/11.jpg" alt="Volkswagen Golf" />
+          <div class="car-info">
+            <div>
+              <h2>Volkswagen Golf</h2>
+              <p class="muted">Automatik · Naftë · 5 ulëse</p>
+            </div>
+            <strong>55€ <small>/ ditë</small></strong>
+          </div>
+          <button
+            class="btn btn-primary full book-car"
+            onclick="rezervoMakinen('golf')"
+          >
+            Rezervo
+          </button>
+        </article>
+
+        <article class="car-card" data-category="hatchback">
+          <img src="assets/images/12.jpg" alt="Volkswagen Golf GTI" />
+          <div class="car-info">
+            <div>
+              <h2>Volkswagen Golf GTI</h2>
+              <p class="muted">Automatik · Benzinë · 5 ulëse</p>
+            </div>
+            <strong>50€ <small>/ ditë</small></strong>
+          </div>
+          <button
+            class="btn btn-primary full book-car"
+            onclick="rezervoMakinen('golf-gti')"
+          >
+            Rezervo
+          </button>
+        </article>
+
         <article class="car-card" data-category="sedan">
-          <img
-            src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80"
-            alt="Mercedes-Benz C-Class"
-          />
+          <img src="assets/images/13.jpg" alt="Mercedes-Benz C-Class" />
           <div class="car-info">
             <div>
               <h2>Mercedes-Benz C-Class</h2>
               <p class="muted">Automatik · Naftë · 5 ulëse</p>
             </div>
-            <strong>55€ <small>/ ditë</small></strong>
+            <strong>75€ <small>/ ditë</small></strong>
           </div>
           <button
             class="btn btn-primary full book-car"
@@ -59,97 +90,53 @@
             Rezervo
           </button>
         </article>
-        <article class="car-card" data-category="sedan">
-          <img
-            src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
-            alt="BMW Seria 3"
-          />
-          <div class="car-info">
-            <div>
-              <h2>BMW Seria 3</h2>
-              <p class="muted">Automatik · Naftë · 5 ulëse</p>
-            </div>
-            <strong>50€ <small>/ ditë</small></strong>
-          </div>
-          <button
-            class="btn btn-primary full book-car"
-            onclick="rezervoMakinen('bmw3')"
-          >
-            Rezervo
-          </button>
-        </article>
-        <article class="car-card" data-category="suv">
-          <img
-            src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80"
-            alt="SUV modern"
-          />
-          <div class="car-info">
-            <div>
-              <h2>Range Rover Evoque</h2>
-              <p class="muted">Automatik · Naftë · 5 ulëse</p>
-            </div>
-            <strong>75€ <small>/ ditë</small></strong>
-          </div>
-          <button
-            class="btn btn-primary full book-car"
-            onclick="rezervoMakinen('range-rover')"
-          >
-            Rezervo
-          </button>
-        </article>
+
         <article class="car-card" data-category="sport">
-          <img
-            src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80"
-            alt="Chevrolet Camaro"
-          />
+          <img src="assets/images/14.jpg" alt="Audi A5" />
           <div class="car-info">
             <div>
-              <h2>Chevrolet Camaro</h2>
-              <p class="muted">Automatik · Benzinë · 4 ulëse</p>
+              <h2>Audi A5</h2>
+              <p class="muted">Automatik · Naftë · 5 ulëse</p>
             </div>
             <strong>65€ <small>/ ditë</small></strong>
           </div>
           <button
             class="btn btn-primary full book-car"
-            onclick="rezervoMakinen('camaro')"
+            onclick="rezervoMakinen('audi-a5')"
           >
             Rezervo
           </button>
         </article>
-        <article class="car-card" data-category="suv">
-          <img
-            src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80"
-            alt="SUV i zi"
-          />
+
+        <article class="car-card" data-category="sedan">
+          <img src="assets/images/15.jpg" alt="BMW Seria 5" />
           <div class="car-info">
             <div>
-              <h2>Volkswagen Tiguan</h2>
-              <p class="muted">Manual · Naftë · 5 ulëse</p>
+              <h2>BMW Seria 5</h2>
+              <p class="muted">Automatik · Naftë · 5 ulëse</p>
             </div>
             <strong>45€ <small>/ ditë</small></strong>
           </div>
           <button
             class="btn btn-primary full book-car"
-            onclick="rezervoMakinen('tiguan')"
+            onclick="rezervoMakinen('bmw5')"
           >
             Rezervo
           </button>
         </article>
+
         <article class="car-card" data-category="sedan">
-          <img
-            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
-            alt="BMW e bardhë"
-          />
+          <img src="assets/images/16.jpeg" alt="Škoda Octavia" />
           <div class="car-info">
             <div>
-              <h2>BMW Seria 5</h2>
+              <h2>Škoda Octavia</h2>
               <p class="muted">Automatik · Naftë · 5 ulëse</p>
             </div>
             <strong>60€ <small>/ ditë</small></strong>
           </div>
           <button
             class="btn btn-primary full book-car"
-            onclick="rezervoMakinen('bmw5')"
+            onclick="rezervoMakinen('skoda-octavia')"
           >
             Rezervo
           </button>
