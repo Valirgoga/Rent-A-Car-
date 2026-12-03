@@ -49,35 +49,29 @@
         </div>
         <div class="slider" aria-label="Galeria e makinave">
           <div class="slide active">
-            <img
-              src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85"
-              alt="Vetura sportive në rrugë"
-            />
+            <img src="assets/images/1.jpg" alt="Vetura sportive në rrugë" />
             <div class="slide-caption">
-              <strong>Komoditet në çdo rrugë</strong
-              ><span>Makina për çdo nevojë</span>
+              <strong>Komoditet në çdo rrugë</strong>
+              <span>Makina për çdo nevojë</span>
             </div>
           </div>
+
           <div class="slide">
-            <img
-              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85"
-              alt="Vetura elegante Porsche"
-            />
+            <img src="assets/images/2.jpg" alt="Vetura elegante Porsche" />
             <div class="slide-caption">
-              <strong>Stil dhe performancë</strong
-              ><span>Zgjedhje për udhëtime speciale</span>
+              <strong>Stil dhe performancë</strong>
+              <span>Zgjedhje për udhëtime speciale</span>
             </div>
           </div>
+
           <div class="slide">
-            <img
-              src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85"
-              alt="Vetura moderne"
-            />
+            <img src="assets/images/3.jpg" alt="Vetura moderne" />
             <div class="slide-caption">
-              <strong>Nisu pa vonesë</strong
-              ><span>Rezervo online në pak hapa</span>
+              <strong>Nisu pa vonesë</strong>
+              <span>Rezervo online në pak hapa</span>
             </div>
           </div>
+
           <button
             class="slider-arrow prev"
             type="button"
@@ -85,6 +79,7 @@
           >
             ‹
           </button>
+
           <button
             class="slider-arrow next"
             type="button"
@@ -92,55 +87,12 @@
           >
             ›
           </button>
-          <div class="slider-dots">
-            <button type="button" id="pika0" onclick="shfaqSlide(0)"></button
-            ><button type="button" id="pika1" onclick="shfaqSlide(1)"></button
-            ><button type="button" id="pika2" onclick="shfaqSlide(2)"></button>
-          </div>
-        </div>
-      </section>
 
-      <section class="booking-section">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">REZERVIMI</p>
-            <h2>Planifiko udhëtimin</h2>
-            <p class="muted">Plotëso të dhënat dhe ne do të të kontaktojmë.</p>
+          <div class="slider-dots">
+            <button type="button" id="pika0" onclick="shfaqSlide(0)"></button>
+            <button type="button" id="pika1" onclick="shfaqSlide(1)"></button>
+            <button type="button" id="pika2" onclick="shfaqSlide(2)"></button>
           </div>
-          <form
-            class="booking-form"
-            id="booking-form"
-            onsubmit="return rezervo();"
-          >
-            <label
-              >Lokacioni i marrjes
-              <select required name="location" id="lokacioni">
-                <option value="">Zgjedh lokacionin</option>
-                <option>Prishtinë</option>
-                <option>Prizren</option>
-                <option>Pejë</option>
-                <option>Ferizaj</option>
-              </select>
-            </label>
-            <label
-              >Data e marrjes<input
-                type="date"
-                name="pickup"
-                id="data-marrjes"
-                required
-            /></label>
-            <label
-              >Data e kthimit<input
-                type="date"
-                name="return"
-                id="data-kthimit"
-                required
-            /></label>
-            <button class="btn btn-primary" type="submit">
-              Dërgo kërkesën
-            </button>
-          </form>
-          <p class="form-message" id="booking-message" role="status"></p>
         </div>
       </section>
 
@@ -150,16 +102,14 @@
           <h2>Makina të rekomanduara</h2>
           <p class="muted">Disa nga modelet që mund t'i zgjedhësh.</p>
         </div>
+
         <div class="car-grid">
           <article class="car-card">
-            <img
-              src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80"
-              alt="Chevrolet Camaro"
-            />
+            <img src="assets/images/11.jpg" alt="Volkswagen Golf" />
             <div class="car-info">
               <div>
-                <h3>Chevrolet Camaro</h3>
-                <p class="muted">Automatik · Benzinë</p>
+                <h3>Volkswagen Golf</h3>
+                <p class="muted">Automatik · Naftë</p>
               </div>
               <strong>65€ <small>/ ditë</small></strong>
             </div>
@@ -167,15 +117,13 @@
               >Shiko detajet</a
             >
           </article>
+
           <article class="car-card">
-            <img
-              src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80"
-              alt="Fiat 500"
-            />
+            <img src="assets/images/12.jpg" alt="Volkswagen Golf GTI" />
             <div class="car-info">
               <div>
-                <h3>Fiat 500</h3>
-                <p class="muted">Automatik · Naftë</p>
+                <h3>Volkswagen Golf GTI</h3>
+                <p class="muted">Automatik · Benzinë</p>
               </div>
               <strong>55€ <small>/ ditë</small></strong>
             </div>
@@ -183,14 +131,12 @@
               >Shiko detajet</a
             >
           </article>
+
           <article class="car-card">
-            <img
-              src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
-              alt="Wolkswagen Polo"
-            />
+            <img src="assets/images/13.jpg" alt="Mercedes-Benz C-Class" />
             <div class="car-info">
               <div>
-                <h3>Wolkswagen Polo</h3>
+                <h3>Mercedes-Benz C-Class</h3>
                 <p class="muted">Automatik · Naftë</p>
               </div>
               <strong>50€ <small>/ ditë</small></strong>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RentDrive | Rezervimi</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body onload="shfaqDetajetRezervimit()">
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navigimi kryesor">
+        <a class="logo" href="index.html">Rent<span>Drive</span></a>
+
+        <button class="menu-toggle" type="button" onclick="ndryshoMenyne()">
+          ☰
+        </button>
+
+        <div class="nav-links">
+          <a href="index.html">Ballina</a>
+          <a class="active" href="veturat.html">Makinat</a>
+          <a href="rrethnesh.html">Rreth Nesh</a>
+          <a href="kontakt.html">Kontakti</a>
+          <a href="login.html">Kyçu</a>
+          <a class="nav-register" href="register.html">Regjistrohu</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container page-main">
+      <section class="page-intro">
+        <p class="eyebrow">REZERVIMI I VETURËS</p>
+        <h1>Plotëso të dhënat e rezervimit</h1>
+        <p class="muted">
+          Kontrollo veturën e zgjedhur dhe plotëso formularin.
+        </p>
+      </section>
+
+      <section class="booking-page-layout">
+        <article class="booking-vehicle-card">
+          <div id="vehicle-details" class="vehicle-details">
+            <p>Po ngarkohen të dhënat e veturës...</p>
+          </div>
+
+          <a class="btn btn-outline full" href="veturat.html"
+            >← Kthehu te makinat</a
+          >
+        </article>
+
+        <section class="form-card booking-details-card">
+          <h2>Të dhënat personale</h2>
+          <p class="muted">Plotëso të dhënat për të dërguar kërkesën.</p>
+
+          <form id="booking-form" onsubmit="return dergoRezervimin();">
+            <input type="hidden" id="booking-car-name" />
+            <input type="hidden" id="booking-car-price" />
+
+            <label>
+              Emri dhe mbiemri
+              <input
+                type="text"
+                id="booking-name"
+                placeholder="Emri Mbiemri"
+                required
+              />
+            </label>
+
+            <label>
+              Numri i telefonit
+              <input
+                type="tel"
+                id="booking-phone"
+                placeholder="+383 4X XXX XXX"
+                required
+              />
+            </label>
+
+            <label>
+              Lokacioni i marrjes
+              <select id="booking-location" required>
+                <option value="">Zgjedh lokacionin</option>
+                <option>Prishtinë</option>
+                <option>Prizren</option>
+                <option>Pejë</option>
+                <option>Ferizaj</option>
+              </select>
+            </label>
+
+            <div class="booking-date-row">
+              <label>
+                Data e marrjes
+                <input
+                  type="date"
+                  id="booking-pickup"
+                  onchange="llogaritCmimin()"
+                  required
+                />
+              </label>
+
+              <label>
+                Data e kthimit
+                <input
+                  type="date"
+                  id="booking-return"
+                  onchange="llogaritCmimin()"
+                  required
+                />
+              </label>
+            </div>
+
+            <div class="booking-total-box">
+              <span>Çmimi i rezervimit</span>
+              <p id="booking-total">Zgjedh datat për të parë çmimin.</p>
+            </div>
+
+            <button class="btn btn-primary full" type="submit">
+              Konfirmo kërkesën
+            </button>
+
+            <p class="form-message" id="booking-result" role="status"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Rent<span>Drive</span></a>
+
+          <p>
+            Udhëtime më të lehta fillojnë me makinën e duhur. Zgjedh veturën,
+            cakto datat dhe bëhu gati për rrugë.
+          </p>
+
+          <div class="footer-social">
+            <span>Facebook</span>
+            <span>Instagram</span>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Linket</h3>
+          <a href="index.html">Ballina</a>
+          <a href="veturat.html">Makinat</a>
+          <a href="rrethnesh.html">Rreth Nesh</a>
+          <a href="kontakt.html">Kontakti</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Llogaria</h3>
+          <a href="login.html">Kyçu</a>
+          <a href="register.html">Regjistrohu</a>
+        </div>
+
+        <div class="footer-column footer-contact">
+          <h3>Na kontakto</h3>
+          <p>Prishtinë, Kosovë</p>
+          <p>+383 44 000 000</p>
+          <p>info@rentdrive.example</p>
+          <span class="footer-hours">E hënë – E shtunë · 08:00–18:00</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
