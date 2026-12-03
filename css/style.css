@@ -1,11 +1,4 @@
-/* Ngjyrat kryesore */
-:root {
-  --line: #e5eaf1;
-  --shadow: 0 5px 20px rgba(20, 36, 58, 0.08);
-  --navy: #14243a;
-  --muted: #697586;
-  --blue: #2563eb;
-}
+/* CSS - Projekti RentDrive */
 
 /* Rregullat baze */
 * {
@@ -67,9 +60,9 @@ textarea {
 }
 
 .logo {
-  font:
-    700 25px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: bold;
   letter-spacing: -1px;
   color: #14243a;
 }
@@ -122,7 +115,7 @@ textarea {
   display: flex;
   align-items: center;
   gap: 48px;
-  padding-block: 68px 75px;
+  padding: 68px 0 75px;
   min-height: 530px;
 }
 
@@ -234,7 +227,10 @@ textarea {
 
 .slide {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   opacity: 0;
   transition: opacity 0.45s;
 }
@@ -244,6 +240,7 @@ textarea {
 }
 
 .slide img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -252,7 +249,10 @@ textarea {
 .slide:after {
   content: "";
   position: absolute;
-  inset: 45% 0 0;
+  top: 45%;
+  right: 0;
+  bottom: 0;
+  left: 0;
   background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
 }
 
@@ -328,37 +328,21 @@ textarea {
   border-radius: 6px;
 }
 
-/* Formulari i rezervimit ne Balline */
-.booking-section {
-  background: #f6f8fb;
-  padding: 55px 0;
-}
-
 .section-heading {
   text-align: center;
   margin-bottom: 28px;
 }
 
 .section-heading h2 {
-  font:
-    700 29px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 29px;
+  font-weight: bold;
   color: #14243a;
   margin: 0 0 8px;
 }
 
 .section-heading p {
   margin-top: 5px;
-}
-
-.booking-form {
-  display: flex;
-  align-items: end;
-  gap: 14px;
-  background: #fff;
-  padding: 20px;
-  border-radius: 14px;
-  box-shadow: 0 12px 35px rgba(20, 36, 58, 0.08);
 }
 
 label {
@@ -394,14 +378,8 @@ textarea {
   resize: vertical;
 }
 
-.booking-form .btn {
-  min-height: 44px;
-  white-space: nowrap;
-}
-
-/* Seksioni i makinave ne Balline dhe faqja Makinat */
 .section {
-  padding-block: 70px;
+  padding: 70px 0;
 }
 
 .car-grid {
@@ -437,9 +415,9 @@ textarea {
 
 .car-info h2,
 .car-info h3 {
-  font:
-    700 16px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
   margin: 0 0 4px;
   color: #14243a;
 }
@@ -462,12 +440,14 @@ textarea {
 }
 
 .book-car {
+  display: block;
+  width: 100%;
   margin-top: 8px;
 }
 
 /* Faqja e makinave */
 .page-main {
-  padding-block: 55px 80px;
+  padding: 55px 0 80px;
   min-height: 70vh;
 }
 
@@ -545,15 +525,15 @@ textarea {
   border-radius: 12px;
   background: #e8efff;
   color: #2563eb;
-  font:
-    700 14px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
 }
 
 .benefit-card h3 {
-  font:
-    700 17px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  font-weight: bold;
   color: #14243a;
   margin: 17px 0 7px;
 }
@@ -581,9 +561,9 @@ textarea {
 }
 
 .home-cta h2 {
-  font:
-    700 27px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 27px;
+  font-weight: bold;
   margin: 0 0 6px;
 }
 
@@ -660,9 +640,9 @@ textarea {
 }
 
 .footer-column h3 {
-  font:
-    700 14px Arial,
-    sans-serif;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
   color: #fff;
   margin: 5px 0 8px;
 }
@@ -693,7 +673,7 @@ textarea {
 @media (max-width: 850px) {
   .hero {
     gap: 28px;
-    padding-block: 48px;
+    padding: 48px 0;
   }
 
   .slider {
@@ -761,7 +741,7 @@ textarea {
   .hero {
     flex-direction: column;
     align-items: stretch;
-    padding-block: 42px;
+    padding: 42px 0;
   }
 
   .hero h1 {
@@ -774,17 +754,8 @@ textarea {
     height: 260px;
   }
 
-  .booking-form {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .booking-form label {
-    width: 100%;
-  }
-
   .section {
-    padding-block: 50px;
+    padding: 50px 0;
   }
 
   .car-card {
@@ -796,7 +767,7 @@ textarea {
   }
 
   .page-main {
-    padding-block: 40px 55px;
+    padding: 40px 0 55px;
   }
 
   .page-intro h1 {
@@ -850,19 +821,19 @@ textarea {
 /* Faqja e rezervimit te makines */
 
 .booking-page-layout {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  display: flex;
   gap: 25px;
   align-items: start;
   margin-top: 35px;
 }
 
 .booking-vehicle-card {
+  flex: 1;
   background: #fff;
-  border: 1px solid var(--line);
+  border: 1px solid #e5eaf1;
   border-radius: 16px;
   padding: 20px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 5px 20px rgba(20, 36, 58, 0.08);
 }
 
 .vehicle-details {
@@ -879,31 +850,32 @@ textarea {
 
 .vehicle-details h2 {
   font-size: 23px;
-  color: var(--navy);
+  color: #14243a;
   margin: 0 0 8px;
 }
 
 .vehicle-details p {
-  color: var(--muted);
+  color: #697586;
   font-size: 14px;
   margin: 5px 0;
 }
 
 .vehicle-details strong {
-  color: var(--blue);
+  color: #2563eb;
 }
 
 .form-card {
+  flex: 1;
   background: #fff;
-  border: 1px solid var(--line);
+  border: 1px solid #e5eaf1;
   border-radius: 16px;
   padding: 25px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 5px 20px rgba(20, 36, 58, 0.08);
 }
 
 .booking-details-card h2 {
   font-size: 23px;
-  color: var(--navy);
+  color: #14243a;
   margin: 0 0 5px;
 }
 
@@ -940,13 +912,12 @@ textarea {
 .booking-details-card input:focus,
 .booking-details-card select:focus {
   outline: none;
-  border-color: var(--blue);
+  border-color: #2563eb;
   box-shadow: 0 0 0 3px #2563eb18;
 }
 
 .booking-date-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
   gap: 15px;
 }
 
@@ -964,7 +935,7 @@ textarea {
 }
 
 .booking-total-box p {
-  color: var(--blue);
+  color: #2563eb;
   font-size: 20px;
   font-weight: 700;
   margin: 5px 0 0;
@@ -976,7 +947,7 @@ textarea {
 
 @media (max-width: 850px) {
   .booking-page-layout {
-    grid-template-columns: 1fr;
+    flex-direction: column;
   }
 
   .vehicle-details img {
@@ -996,7 +967,7 @@ textarea {
   }
 
   .booking-date-row {
-    grid-template-columns: 1fr;
+    flex-direction: column;
   }
 
   .vehicle-details img {
