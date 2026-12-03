@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>RentDrive | Regjistrohu</title><link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script></head>
+<body>
+<header class="site-header"><nav class="navbar container" aria-label="Navigimi kryesor"><a class="logo" href="index.html">Rent<span>Drive</span></a><button class="menu-toggle" type="button" onclick="ndryshoMenyne()">☰</button><div class="nav-links">
+        <a href="index.html">Ballina</a>
+        <a href="veturat.html">Makinat</a>
+        <a href="rrethnesh.html">Rreth Nesh</a>
+        <a href="kontakt.html">Kontakti</a>
+        <a href="login.html">Kyçu</a>
+        <a class="nav-register active-button" href="register.html">Regjistrohu</a>
+      </div></nav></header>
+<main class="auth-main">
+  <section class="form-card auth-card"><p class="eyebrow">KRIJO LLOGARI</p><h1>Regjistrohu</h1><p class="muted">Plotëso formularin për të krijuar llogarinë demo.</p>
+    <form id="register-form" onsubmit="return regjistrohu()"><label>Emri dhe mbiemri<input type="text" name="fullname" id="register-name" placeholder="Emri Mbiemri" required minlength="3"></label><label>Email<input type="email" name="email" id="register-email" placeholder="email@example.com" required></label><label>Numri i telefonit<input type="tel" name="phone" id="register-phone" placeholder="+383 4X XXX XXX" required></label><label>Gjinia<select name="gender" required><option value="">Zgjedh</option><option value="female">Femër</option><option value="male">Mashkull</option><option value="other">Tjetër</option></select></label><fieldset><legend>Lloji i patentë-shoferit</legend><label class="radio-label"><input type="radio" name="license" value="B" required> Kategoria B</label><label class="radio-label"><input type="radio" name="license" value="Other"> Tjetër</label></fieldset><label>Fjalëkalimi<div class="password-wrap"><input type="password" name="password" id="register-password" minlength="6" placeholder="Të paktën 6 karaktere" required><button type="button" class="toggle-password" onclick="shfaqFjalekalimin('register-password', this)">Shfaq</button></div></label><label class="check-label"><input type="checkbox" name="terms" required> Pranoj kushtet e përdorimit.</label><button class="btn btn-primary full" type="submit">Krijo llogari</button><p class="form-message" id="register-message" role="status"></p></form>
+    <p class="auth-switch">Ke llogari? <a href="login.html">Kyçu këtu</a></p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html">Rent<span>Drive</span></a>
+      <p>Udhëtime më të lehta fillojnë me makinën e duhur. Zgjedh veturën, cakto datat dhe bëhu gati për rrugë.</p>
+      <div class="footer-social"><span>Facebook</span><span>Instagram</span></div>
+    </div>
+    <div class="footer-column">
+      <h3>Linket</h3>
+      <a href="index.html">Ballina</a>
+      <a href="veturat.html">Makinat</a>
+      <a href="rrethnesh.html">Rreth Nesh</a>
+      <a href="kontakt.html">Kontakti</a>
+    </div>
+    <div class="footer-column">
+      <h3>Llogaria</h3>
+      <a href="login.html">Kyçu</a>
+      <a class="active" href="register.html">Regjistrohu</a>
+      <a href="veturat.html">Rezervo një makinë</a>
+    </div>
+    <div class="footer-column footer-contact">
+      <h3>Na kontakto</h3>
+      <p>Prishtinë, Kosovë</p>
+      <p>+383 44 000 000</p>
+      <p>info@rentdrive.example</p>
+      <span class="footer-hours">E hënë – E shtunë · 08:00–18:00</span>
+    </div>
+  </div>
+  
+</footer>
+</body></html>
