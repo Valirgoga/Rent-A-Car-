@@ -1,5 +1,5 @@
 function ndryshoMenyne() {
-  var menu = document.getElementsByClassName("nav-links")[0];
+  let menu = document.getElementsByClassName("nav-links")[0];
 
   if (menu.style.display == "flex") {
     menu.style.display = "none";
@@ -8,10 +8,10 @@ function ndryshoMenyne() {
   }
 }
 
-var numriSlide = 0;
+let numriSlide = 0;
 
 function shfaqSlide(numri) {
-  var slides = document.getElementsByClassName("slide");
+  let slides = document.getElementsByClassName("slide");
 
   if (numri >= slides.length) {
     numriSlide = 0;
@@ -21,7 +21,7 @@ function shfaqSlide(numri) {
     numriSlide = numri;
   }
 
-  for (var i = 0; i < slides.length; i++) {
+  for (let i = 0; i < slides.length; i++) {
     slides[i].className = "slide";
     document.getElementById("pika" + i).className = "";
   }
@@ -32,4 +32,88 @@ function shfaqSlide(numri) {
 
 function ndryshoSlide(hapi) {
   shfaqSlide(numriSlide + hapi);
+}
+
+let listaMakinave = [
+  {
+    id: "golf",
+    emri: "Volkswagen Golf",
+    kategoria: "Sedan",
+    motori: "Naftë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 55,
+    foto: "assets/images/11.jpg",
+  },
+  {
+    id: "golf-gti",
+    emri: "Volkswagen Golf GTI",
+    kategoria: "Sport",
+    motori: "Benzinë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 50,
+    foto: "assets/images/12.jpg",
+  },
+  {
+    id: "mercedes",
+    emri: "Mercedes-Benz C-Class",
+    kategoria: "Sedan",
+    motori: "Naftë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 75,
+    foto: "assets/images/13.jpg",
+  },
+  {
+    id: "audi-a5",
+    emri: "Audi A5",
+    kategoria: "Sport",
+    motori: "Naftë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 65,
+    foto: "assets/images/14.jpg",
+  },
+  {
+    id: "bmw5",
+    emri: "BMW Seria 5",
+    kategoria: "Sport",
+    motori: "Naftë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 45,
+    foto: "assets/images/15.jpg",
+  },
+  {
+    id: "skoda-octavia",
+    emri: "Škoda Octavia",
+    kategoria: "Sedan",
+    motori: "Naftë",
+    transmisioni: "Automatik",
+    ulset: "5 ulëse",
+    cmimi: 60,
+    foto: "assets/images/16.jpeg",
+  },
+];
+
+function rezervoMakinen(idMakines) {
+  localStorage.setItem("veturaZgjedhur", idMakines);
+  window.location.href = "rezervimi.html";
+}
+
+function filtroMakinat() {
+  let kategoria = document.getElementById("car-filter").value;
+  let makinat = document.getElementsByClassName("car-card");
+
+  for (let i = 0; i < makinat.length; i++) {
+    if (
+      kategoria == "all" ||
+      makinat[i].getAttribute("data-category") == kategoria
+    ) {
+      makinat[i].style.display = "block";
+    } else {
+      makinat[i].style.display = "none";
+    }
+  }
 }
