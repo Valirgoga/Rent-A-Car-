@@ -117,3 +117,51 @@ function filtroMakinat() {
     }
   }
 }
+
+function shfaqFjalekalimin(id, butoni) {
+    let fusha = document.getElementById(id);
+
+    if (fusha.type == "password") {
+        fusha.type = "text";
+        butoni.innerHTML = "Fshih";
+    } else {
+        fusha.type = "password";
+        butoni.innerHTML = "Shfaq";
+    }
+}
+
+
+function regjistrohu() {
+    let emri = document.getElementById("register-name").value;
+    let email = document.getElementById("register-email").value.toLowerCase();
+    let telefoni = document.getElementById("register-phone").value;
+    let fjalekalimi = document.getElementById("register-password").value;
+    let mesazhi = document.getElementById("register-message");
+    let perdoruesit = JSON.parse(localStorage.getItem("rentdrive-users"));
+
+    if (perdoruesit == null) {
+        perdoruesit = [];
+    }
+
+    for (let i = 0; i < perdoruesit.length; i++) {
+        if (perdoruesit[i].email == email) {
+            mesazhi.innerHTML = "Ky email eshte regjistruar me heret.";
+            return false;
+        }
+    }
+
+    let perdoruesi = {
+        name: emri,
+        email: email,
+        phone: telefoni,
+        password: fjalekalimi
+    };
+
+    perdoruesit.push(perdoruesi);
+    localStorage.setItem("rentdrive-users", JSON.stringify(perdoruesit));
+
+    mesazhi.innerHTML = "Llogaria demo u krijua me sukses. Tani mund te kyqeni.";
+    document.getElementById("register-form").reset();
+
+    return false;
+}
