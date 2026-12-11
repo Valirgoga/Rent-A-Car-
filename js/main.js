@@ -169,3 +169,64 @@ function shfaqDetajetRezervimit() {
     }
   }
 }
+
+// Llogaritja e cmimit te rezervimit
+function llogaritCmimin() {
+  let dataMarrjes = document.getElementById("booking-pickup").value;
+  let dataKthimit = document.getElementById("booking-return").value;
+  let cmimi = document.getElementById("booking-car-price").value;
+  let rezultati = document.getElementById("booking-total");
+
+  if (dataMarrjes == "" || dataKthimit == "") {
+    rezultati.innerHTML = "Zgjedh datat për të parë çmimin.";
+  } else {
+    let fillimi = new Date(dataMarrjes);
+    let fundi = new Date(dataKthimit);
+    let diferenca = fundi - fillimi;
+    let ditet = diferenca / (1000 * 60 * 60 * 24);
+
+    if (ditet <= 0) {
+      rezultati.innerHTML =
+        "Data e kthimit duhet të jetë pas datës së marrjes.";
+    } else {
+      let totali = ditet * Number(cmimi);
+
+      rezultati.innerHTML =
+        ditet + " ditë × " + cmimi + "€ = <strong>" + totali + "€</strong>";
+    }
+  }
+}
+
+// Dergo rezervimin
+function dergoRezervimin() {
+  let emri = document.getElementById("booking-name").value;
+  let telefoni = document.getElementById("booking-phone").value;
+  let lokacioni = document.getElementById("booking-location").value;
+  let dataMarrjes = document.getElementById("booking-pickup").value;
+  let dataKthimit = document.getElementById("booking-return").value;
+  let mesazhi = document.getElementById("booking-result");
+
+  if (
+    emri == "" ||
+    telefoni == "" ||
+    lokacioni == "" ||
+    dataMarrjes == "" ||
+    dataKthimit == ""
+  ) {
+    mesazhi.innerHTML = "Ju lutem plotësoni të gjitha fushat.";
+  } else if (dataKthimit <= dataMarrjes) {
+    mesazhi.innerHTML = "Data e kthimit duhet të jetë pas datës së marrjes.";
+  } else {
+    mesazhi.innerHTML =
+      "Faleminderit " +
+      emri +
+      "! Kërkesa për rezervimin e veturës u pranua në demonstrim. " +
+      "Do t'ju kontaktojmë në " +
+      telefoni +
+      ".";
+
+    document.getElementById("booking-form").reset();
+  }
+
+  return false;
+}
