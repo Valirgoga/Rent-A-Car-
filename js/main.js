@@ -107,10 +107,11 @@ function filtroMakinat() {
   let makinat = document.getElementsByClassName("car-card");
 
   for (let i = 0; i < makinat.length; i++) {
-    if (
-      kategoria == "all" ||
-      makinat[i].getAttribute("data-category") == kategoria
-    ) {
+    let kategoriaMakines = makinat[i].getAttribute("data-category");
+
+    if (kategoria == "all") {
+      makinat[i].style.display = "block";
+    } else if (kategoriaMakines == kategoria) {
       makinat[i].style.display = "block";
     } else {
       makinat[i].style.display = "none";
@@ -118,37 +119,83 @@ function filtroMakinat() {
   }
 }
 
-function shfaqFjalekalimin(id, butoni) {
-    let fusha = document.getElementById(id);
+function shfaqDetajetRezervimit() {
+  let idMakines = localStorage.getItem("veturaZgjedhur");
+  let detajet = document.getElementById("vehicle-details");
+  let uGjet = false;
 
-    if (fusha.type == "password") {
-        fusha.type = "text";
-        butoni.innerHTML = "Fshih";
-    } else {
-        fusha.type = "password";
-        butoni.innerHTML = "Shfaq";
+  if (detajet != null) {
+    for (let i = 0; i < listaMakinave.length; i++) {
+      if (listaMakinave[i].id == idMakines) {
+        detajet.innerHTML =
+          '<img src="' +
+          listaMakinave[i].foto +
+          '" alt="' +
+          listaMakinave[i].emri +
+          '">' +
+          '<div class="vehicle-info">' +
+          '<p class="eyebrow">VETURA E ZGJEDHUR</p>' +
+          "<h2>" +
+          listaMakinave[i].emri +
+          "</h2>" +
+          "<p>" +
+          listaMakinave[i].kategoria +
+          " · " +
+          listaMakinave[i].transmisioni +
+          " · " +
+          listaMakinave[i].motori +
+          "</p>" +
+          "<p>" +
+          listaMakinave[i].ulset +
+          "</p>" +
+          "<strong>" +
+          listaMakinave[i].cmimi +
+          "€ <small>/ ditë</small></strong>" +
+          "</div>";
+
+        document.getElementById("booking-car-name").value =
+          listaMakinave[i].emri;
+
+        document.getElementById("booking-car-price").value =
+          listaMakinave[i].cmimi;
+
+        uGjet = true;
+      }
     }
+
+    if (uGjet == false) {
+      detajet.innerHTML =
+        "<p>Nuk u gjet vetura. Ju lutem kthehuni te lista e makinave.</p>";
+    }
+  }
 }
 
+// Llogaritja e cmimit te rezervimit
+function llogaritCmimin() {
+  let dataMarrjes = document.getElementById("booking-pickup").value;
+  let dataKthimit = document.getElementById("booking-return").value;
+  let cmimi = document.getElementById("booking-car-price").value;
+  let rezultati = document.getElementById("booking-total");
 
-function regjistrohu() {
-    let emri = document.getElementById("register-name").value;
-    let email = document.getElementById("register-email").value.toLowerCase();
-    let telefoni = document.getElementById("register-phone").value;
-    let fjalekalimi = document.getElementById("register-password").value;
-    let mesazhi = document.getElementById("register-message");
-    let perdoruesit = JSON.parse(localStorage.getItem("rentdrive-users"));
+  if (dataMarrjes == "" || dataKthimit == "") {
+    rezultati.innerHTML = "Zgjedh datat për të parë çmimin.";
+  } else {
+    let fillimi = new Date(dataMarrjes);
+    let fundi = new Date(dataKthimit);
+    let diferenca = fundi - fillimi;
+    let ditet = diferenca / (1000 * 60 * 60 * 24);
 
-    if (perdoruesit == null) {
-        perdoruesit = [];
+    if (ditet <= 0) {
+      rezultati.innerHTML =
+        "Data e kthimit duhet të jetë pas datës së marrjes.";
+    } else {
+      let totali = ditet * Number(cmimi);
+
+      rezultati.innerHTML =
+        ditet + " ditë × " + cmimi + "€ = <strong>" + totali + "€</strong>";
     }
-
-    for (let i = 0; i < perdoruesit.length; i++) {
-        if (perdoruesit[i].email == email) {
-            mesazhi.innerHTML = "Ky email eshte regjistruar me heret.";
-            return false;
-        }
-    }
+  }
+}
 
     let perdoruesi = {
         name: emri,
@@ -208,4 +255,37 @@ function dergoMesazhin() {
     }
 
     return false;
+}
+// Dergo rezervimin
+function dergoRezervimin() {
+  let emri = document.getElementById("booking-name").value;
+  let telefoni = document.getElementById("booking-phone").value;
+  let lokacioni = document.getElementById("booking-location").value;
+  let dataMarrjes = document.getElementById("booking-pickup").value;
+  let dataKthimit = document.getElementById("booking-return").value;
+  let mesazhi = document.getElementById("booking-result");
+
+  if (
+    emri == "" ||
+    telefoni == "" ||
+    lokacioni == "" ||
+    dataMarrjes == "" ||
+    dataKthimit == ""
+  ) {
+    mesazhi.innerHTML = "Ju lutem plotësoni të gjitha fushat.";
+  } else if (dataKthimit <= dataMarrjes) {
+    mesazhi.innerHTML = "Data e kthimit duhet të jetë pas datës së marrjes.";
+  } else {
+    mesazhi.innerHTML =
+      "Faleminderit " +
+      emri +
+      "! Kërkesa për rezervimin e veturës u pranua në demonstrim. " +
+      "Do t'ju kontaktojmë në " +
+      telefoni +
+      ".";
+
+    document.getElementById("booking-form").reset();
+  }
+
+  return false;
 }
