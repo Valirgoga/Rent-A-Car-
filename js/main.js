@@ -155,13 +155,57 @@ function regjistrohu() {
         email: email,
         phone: telefoni,
         password: fjalekalimi
-    };
+    } 
 
     perdoruesit.push(perdoruesi);
     localStorage.setItem("rentdrive-users", JSON.stringify(perdoruesit));
 
     mesazhi.innerHTML = "Llogaria demo u krijua me sukses. Tani mund te kyqeni.";
     document.getElementById("register-form").reset();
+
+    return false;
+}
+
+
+function kycu() {
+    let email = document.getElementById("login-email").value.toLowerCase();
+    let fjalekalimi = document.getElementById("login-password").value;
+    let mesazhi = document.getElementById("login-message");
+    let perdoruesit = JSON.parse(localStorage.getItem("rentdrive-users"));
+    let uGjet = false;
+
+    if (perdoruesit == null) {
+        perdoruesit = [];
+    }
+
+    for (let i = 0; i < perdoruesit.length; i++) {
+        if (perdoruesit[i].email == email && perdoruesit[i].password == fjalekalimi) {
+            uGjet = true;
+            mesazhi.innerHTML = "Mire se erdhe, " + perdoruesit[i].name + "! Kyqja u krye me sukses.";
+        }
+    }
+
+    if (uGjet == false) {
+        mesazhi.innerHTML = "Email ose fjalekalim i pasakte. Kontrolloni te dhenat.";
+    }
+
+    return false;
+}
+
+
+
+function dergoMesazhin() {
+    let emri = document.getElementById("contact-name").value;
+    let email = document.getElementById("contact-email").value;
+    let teksti = document.getElementById("contact-text").value;
+    let mesazhi = document.getElementById("contact-message");
+
+    if (emri == "" || email == "" || teksti == "") {
+        mesazhi.innerHTML = "Ju lutem plotesoni te gjitha fushat.";
+    } else {
+        mesazhi.innerHTML = "Mesazhi u pranua ne demonstrim. Nuk u dergua ne email.";
+        document.getElementById("contact-form").reset();
+    }
 
     return false;
 }
