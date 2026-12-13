@@ -170,7 +170,6 @@ function shfaqDetajetRezervimit() {
   }
 }
 
-// Llogaritja e cmimit te rezervimit
 function llogaritCmimin() {
   let dataMarrjes = document.getElementById("booking-pickup").value;
   let dataKthimit = document.getElementById("booking-return").value;
@@ -197,7 +196,6 @@ function llogaritCmimin() {
   }
 }
 
-// Dergo rezervimin
 function dergoRezervimin() {
   let emri = document.getElementById("booking-name").value;
   let telefoni = document.getElementById("booking-phone").value;
