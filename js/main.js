@@ -323,3 +323,14 @@ function dergoRezervimin() {
 
   return false;
 }
+function shfaqFjalekalimin(id, butoni) {
+  let fusha = document.getElementById(id);
+
+  if (fusha.type == "password") {
+    fusha.type = "text";
+    butoni.innerHTML = "Fshih";
+  } else {
+    fusha.type = "password";
+    butoni.innerHTML = "Shfaq";
+  }
+}
